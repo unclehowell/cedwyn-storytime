@@ -10,7 +10,7 @@
   "status",
   "page"
  ],
- "synced_utc": "2026-11-20T23:17:50Z",
+ "synced_utc": "2026-12-17T11:53:46Z",
  "count": 585,
  "not_in_central": [
   "EV-0900"
@@ -2179,10 +2179,10 @@
   "EV-0241": {
    "id": "EV-0241",
    "kind": "evidence",
-   "title": "National Farm Survey of England and Wales 1941–1943, individual farm records: “Parish No. 39 Parish: Penarth”",
-   "date_display": "1941–1943",
+   "title": "National Farm Survey: Great House Farm, Llandough (GN/39/18)",
+   "date_display": "1941-1943",
    "date_sort": "1941",
-   "status": "PENDING — catalogue entry verified; not seen. That Great House Farm’s form is in this bundle is an INFERENCE (see below).",
+   "status": "Primary survey forms inspected in the official Discovery viewer. Annotated parcel map not matched.",
    "page": "https://research.bucklerfamily.estate/evidence/ev-0241-tna-maf-32-1220-39-national-farm-survey-penarth-1941/"
   },
   "EV-0242": {
