@@ -10,7 +10,7 @@
   "status",
   "page"
  ],
- "synced_utc": "2026-12-17T11:53:46Z",
+ "synced_utc": "2026-12-20T02:08:14Z",
  "count": 585,
  "not_in_central": [
   "EV-0900"
@@ -2575,10 +2575,10 @@
   "EV-0285": {
    "id": "EV-0285",
    "kind": "evidence",
-   "title": "Western Mail search-result snippets, 1925–1939: “damages in respect of losses by dogs worrying sheep was claimed by Mr. John Williams, Great House Farm, Llandough” (26 Mar 1925, p.4); “PONY, 12.2, ride or drive; best offer.— Great House Farm, Llandough, near Penarth” (8 and 9 Jun 1937, p.3); “LOST from Great House Farm, Twelve-bore Gun; number known.—Williams, Llandough” (6 Feb 1939, p.2)",
-   "date_display": "26 March 1925; 8–9 June 1937; 6 February 1939",
+   "title": "Western Mail search-result snippets, 1925–1939: “damages in respect of losses by dogs worrying sheep was claimed by Mr. John Williams, Great House Farm, Llandough” (26 Mar 1925, p.4); James Blair, Cardiff City captain, at Penarth police court to answer John Williams of Great House Farm's claim (2 Apr 1925, p.10); “PONY, 12.2, ride or drive; best offer.— Great House Farm, Llandough, near Penarth” (8 and 9 Jun 1937, p.3); “LOST from Great House Farm, Twelve-bore Gun; number known.—Williams, Llandough” (6 Feb 1939, p.2)",
+   "date_display": "26 March 1925; 2 April 1925; 8–9 June 1937; 6 February 1939",
    "date_sort": "1925-03-26",
-   "status": "SOURCE PENDING (snippets read 21 Oct 2026; full pages not read)",
+   "status": "SOURCE PENDING (snippets read 21 Oct 2026 and 19 Dec 2026; full pages not read)",
    "page": "https://research.bucklerfamily.estate/evidence/ev-0285-snippets-only-western-mail-1925-1939-naming-great-house-farm-llandough-john-willia/"
   },
   "EV-0286": {
